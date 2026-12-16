@@ -1,23 +1,23 @@
 class Dx < Formula
   desc "Directory navigation CLI/TUI"
   homepage "https://github.com/nickcox/dx"
-  version "0.13.0"
+  version "0.14.0"
   license "MIT"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/nickcox/dx/releases/download/v0.13.0/dx-macos-arm64"
-      sha256 "8a6a6c7509a2eb43bed5caf95bbc4f868dec4829fd5cb34efa4e59938380b135"
+      url "https://github.com/nickcox/dx/releases/download/v0.14.0/dx-macos-arm64"
+      sha256 "3fcaf8e44ef2460a1efaf95f449cb9309d27e5b4f8a9300a270a513e7d66ae1f"
     else
-      url "https://github.com/nickcox/dx/releases/download/v0.13.0/dx-macos-x86_64"
-      sha256 "0efebb77470bf2a43a3e5d17a73434206120d7528c8cb12fccf318470856d547"
+      url "https://github.com/nickcox/dx/releases/download/v0.14.0/dx-macos-x86_64"
+      sha256 "a6ccb0a5027c9a197179f9aca28c6b0a09decf0852d5f86869731bf52e8acbd6"
     end
   elsif OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/nickcox/dx/releases/download/v0.13.0/dx-linux-arm64"
-      sha256 "06eb9302ce5f84669693a3b727caa8472d4af0da716b86afff6dc2a0c807ecfd"
+      url "https://github.com/nickcox/dx/releases/download/v0.14.0/dx-linux-arm64"
+      sha256 "82fc275de42c5a3abfda6c0e068fb252d75a195ea66d3aafad6089f0a2a1709f"
     else
-      url "https://github.com/nickcox/dx/releases/download/v0.13.0/dx-linux-x86_64"
-      sha256 "4aca3ea12fdc2b54c993b43f78d5355c5c7455c62719aee8a6644ad2c1592f5e"
+      url "https://github.com/nickcox/dx/releases/download/v0.14.0/dx-linux-x86_64"
+      sha256 "8f72e2b07e760a21b5faee949257b8dae92f2814cb84c11601951b4c82feb659"
     end
   end
   def install
